@@ -1,0 +1,8 @@
+Ruta / :
+Muestra el mensaje “Servidor activo”, indicando que el servidor funciona correctamente.
+
+Ruta /saludo :
+Muestra el mensaje “Hola comunidad”.
+
+Ruta /mensaje/juan :
+Muestra el mensaje “Hola juan” usando el parámetro enviado en la URL.
